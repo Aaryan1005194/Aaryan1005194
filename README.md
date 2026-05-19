@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 IT Undergraduate at MMMUT, Gorakhpur<br><br>🧠 Strong foundation in DSA & Competitive Programming (C++)<br><br>🏆 CodeChef Rating: 1300+<br><br>🌐 Frontend experience with HTML, CSS, JavaScript<br><br>⚙️ Currently learning Django for backend & full-stack development<br><br>🔓 Actively solving CTF challenges and exploring codebases<br><br>🛠️ Built multiple real-world & hackathon projects<br><br>🤝 Passionate about Open Source & GSoC-style contributions<br><br>📈 Focused on writing clean, scalable, and well-documented code
+🎓 IT Undergraduate at MMMUT, Gorakhpur<br><br>🧠 Strong foundation in DSA & Competitive Programming (C++)<br><br>🏆 CodeChef Rating: 1400+<br><br>🏆 CodeForces Rating: 971+<br><br>🌐 Frontend experience with HTML, CSS, JavaScript<br><br>⚙️ Currently learning Django for backend & full-stack development<br><br>🔓 Actively solving CTF challenges and exploring codebases<br><br>🛠️ Built multiple real-world & hackathon projects<br><br>🤝 Passionate about Open Source & GSoC-style contributions<br><br>📈 Focused on writing clean, scalable, and well-documented code
 
 
 ## 🌐 Socials:
